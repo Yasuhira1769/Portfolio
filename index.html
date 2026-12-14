@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>張 逸訢 | ゲームプログラマー ポートフォリオ</title>
+<meta name="description" content="神戸電子専門学校 ゲームエンジニア学科 2028年3月卒業見込み。C++を中心としたゲームプログラミングのポートフォリオです。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/slide.css">
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#about" data-tab="about">張 逸訢 <span>Portfolio</span></a>
+    <nav class="nav">
+      <a href="#works" data-tab="works">作品</a>
+      <a href="#about" data-tab="about">プロフィール</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- プロフィール・連絡先 -->
+  <section class="hero wrap tab-panel" id="about">
+    <p class="eyebrow">Game Programmer / 2028年3月卒業見込み</p>
+    <h1><ruby>張<rt>ちょう</rt></ruby> <ruby>逸訢<rt>いつきん</rt></ruby></h1>
+    <p class="lead">
+      台湾出身。2024年10月より日本へ留学。<br>
+      C++とC#でゲームの「動く仕組み」を作ることが得意です。<br>
+      自作ゲームエンジン・エディタの開発、敵AI、ダンジョン生成など、<br>
+      遊びを支えるシステムの実装に取り組んできました。
+    </p>
+    <dl class="facts">
+      <div><dt>在学中の学校</dt><dd>神戸電子専門学校<br><span class="sub">ゲームエンジニア学科</span></dd></div>
+      <div><dt>志望職種</dt><dd>ゲームプログラマー<br><span class="sub tight">ゲームプレイ／ギミック／UI<br>ゲームエンジン／インゲームシステム</span></dd></div>
+      <div><dt>言語</dt><dd>中国語<span class="sub">（ネイティブ）</span><br>日本語<span class="sub">（JLPT N1）</span></dd></div>
+    </dl>
+
+    <!-- スキル・資格 -->
+    <div class="skills-block" id="skills">
+      <h2 class="section-title">スキル・資格</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>プログラミング</h3>
+          <ul class="skill-list">
+            <li><b>C++</b><span>DirectX 11によるゲーム開発<span class="sub">（約2年）</span><br>自作ゲームエンジン・エディタの開発</span></li>
+            <li><b>C#</b><span>Unityによるゲーム開発<span class="sub">（約5年）</span></span></li>
+            <li><b>グラフィックス</b><span>DirectX 11</span></li>
+            <li><b>ライブラリ</b><span><span class="nb">KdFramework</span><span class="nb">／KdFramework3D</span><span class="nb">／Jolt Physics</span><br><span class="nb">Dear ImGui</span><span class="nb">／Effekseer</span><span class="nb">／XAudio2</span></span></li>
+            <li><b>ツール</b><span>Visual Studio／Git／Maya／Live2D</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>資格</h3>
+          <ul class="cert-list">
+            <li><time>2025年6月</time>C言語プログラミング能力認定試験 2級</li>
+            <li><time>2025年9月</time>情報セキュリティマネジメント試験</li>
+            <li><time>2025年12月</time>日本語能力試験 N1</li>
+            <li><time>2026年2月</time>ITパスポート試験</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- 連絡先 -->
+    <div class="contact-block" id="contact">
+      <h2 class="section-title">連絡先</h2>
+      <div class="card contact">
+        <p><b>Mail</b><span class="mail-list"><span><a href="mailto:kd1426703@st.kobedenshi.ac.jp">kd1426703@st.kobedenshi.ac.jp</a><small>（学校）</small></span><span><a href="mailto:Yasuhira1769@gmail.com">Yasuhira1769@gmail.com</a><small>（個人）</small></span></span></p>
+        <p><b>GitHub</b><a href="https://github.com/Yasuhira1769" target="_blank" rel="noopener">github.com/Yasuhira1769</a></p>
+        <p><b>X</b><span><a href="https://x.com/H6am9u" target="_blank" rel="noopener">@H6am9u</a><small>（制作過程を発信中）</small></span></p>
+      </div>
+    </div>
+
+    <!-- 制作についての注記 -->
+    <p class="site-note">※本ポートフォリオサイト（HTML・CSSなど）は、生成AIを活用して制作しました。<br>掲載作品の内容・画像・動画は本人によるものです。</p>
+  </section>
+
+  <!-- 作品一覧 -->
+  <section class="wrap tab-panel" id="works">
+    <!-- 作品スライド -->
+    <div class="carousel" id="carousel">
+      <button class="arrow prev" type="button" aria-label="前の作品">&#10094;</button>
+      <div class="slides">
+    <!-- 作品1：メイン作品 -->
+    <article class="work slide" id="work-current" data-tone="light">
+      <div class="slide-bg" style="background-image: url('assets/images/sheep.jpg')">
+        <video class="bg-video" src="assets/videos/Sheep_GamePlay.mp4" poster="assets/videos/Sheep_GamePlay.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+      </div>
+      <div class="work-media">
+        <img class="shot" src="assets/images/sheep.jpg" alt="めっちゃはめる♡ふれんどしーぷ！ タイトル画面">
+        <p class="links">
+          <a class="btn ghost" href="https://www.youtube.com/watch?v=zZfqgNzUE-U" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>プレイ動画<span class="plat">| YouTube</span></a>
+        </p>
+      </div>
+      <div class="work-body">
+        <ul class="tags"><li class="tag main">メイン作品</li><li class="tag">個人制作</li><li class="tag">自作エンジン</li></ul>
+        <h3>めっちゃはめる♡ふれんどしーぷ！</h3>
+        <ul class="meta">
+          <li><b>ジャンル</b><span>3Dアクション</span></li>
+          <li><b>制作時期</b><span>2026年6月〜10月（約4か月）</span></li>
+          <li><b>制作人数</b><span>1人</span></li>
+          <li><b>開発環境</b><span>C++20／DirectX 11／KdFramework3D</span></li>
+        </ul>
+        <p class="summary">
+          プレイヤーは頭に角の生えた<span class="term">しーぷ</span>となり、角を振るう動きから「引き寄せる」「回して引き抜く」といった操作へ派生させながら、
+          旅の途中でほかの<span class="term">しーぷ</span>たちと<span class="term">ふれんどしーぷ</span>になっていく3Dアクションゲームです。
+          ゲーム本体とエンジンを一人で制作しました。
+        </p>
+
+        <h4>技術的な工夫</h4>
+        <div class="point">
+          <img class="point-img" src="assets/images/sheep_point1.jpg" alt="角のボーン構造" style="object-position: center 35%">
+          <p class="point-title">角のビジュアル表現と動き</p>
+          <dl>
+            <dt>課題</dt><dd>弾力があり、自由に振り回せる角を表現したい</dd>
+            <dt>解決</dt><dd>バネの物理計算で角の先端座標を求め、そこからベジェ曲線で各ボーンの座標を算出して配置した</dd>
+            <dt>結果</dt><dd>角の先端座標を変えるだけで、振り回しや穴への挿し込みなどの動きを表現できるようになった</dd>
+          </dl>
+        </div>
+        <div class="point">
+          <img class="point-img" src="assets/images/sheep_point2.jpg" alt="自作エディタの画面">
+          <p class="point-title">エディタで操作感調整とステージ制作</p>
+          <dl>
+            <dt>課題</dt><dd>最適な遊び心地を追求するため、数値やステージの調整に多くの時間がかかる</dd>
+            <dt>解決</dt><dd>既存エンジンのGameObject／Component構造をもとにエディタを制作。シーン上でオブジェクトを直接動かして配置でき、リフレクション的なシリアライズにより、フィールドを宣言するだけでInspectorに表示・保存される仕組みを作った</dd>
+            <dt>結果</dt><dd>既存エンジンの上にエディタを構築したことで、開発スピードが大幅に向上した</dd>
+          </dl>
+        </div>
+      </div>
+    </article>
+
+    <!-- 作品2：温泉使いとの旅路 -->
+    <article class="work slide" id="work-onsen" data-tone="light">
+      <div class="slide-bg" style="background-image: url('assets/images/onsen.jpg')">
+        <video class="bg-video" src="assets/videos/Onsen_GamePlay.mp4" poster="assets/videos/Onsen_GamePlay.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+      </div>
+      <div class="work-media">
+        <img class="shot" src="assets/images/onsen.jpg" alt="温泉使いとの旅路 ゲーム画面">
+        <p class="links">
+          <a class="btn ghost" href="https://www.youtube.com/watch?v=nMRDXYtQKvk" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>プレイ動画<span class="plat">| YouTube</span></a>
+        </p>
+      </div>
+      <div class="work-body">
+        <ul class="tags"><li class="tag">個人制作</li></ul>
+        <h3>温泉使いとの旅路</h3>
+        <ul class="meta">
+          <li><b>ジャンル</b><span>3Dパズル</span></li>
+          <li><b>制作時期</b><span>2026年5月〜6月（約1か月半）</span></li>
+          <li><b>制作人数</b><span>1人</span></li>
+          <li><b>開発環境</b><span>C++20／DirectX 11／KdFramework3D</span></li>
+        </ul>
+        <p class="summary">
+          プレイヤーは、温泉の力で戦う<span class="term">温泉使い</span>の杖に宿る精霊となり、<span class="term">湯主</span>の意思に従って、
+          杖の中の世界で求められた温泉を調合し、魔法を発動させる3Dパズルゲームです。
+        </p>
+
+        <h4>技術的な工夫</h4>
+        <div class="point">
+          <img class="point-img" src="assets/images/onsen_point1.jpg" alt="方塊の温泉水が流れる画面">
+          <p class="point-title">流体表現</p>
+          <dl>
+            <dt>課題</dt><dd>ブロックで表現された世界の中で、温泉水のブロックによって、そのマスの水量・流れる方向・流速などを表現したい</dd>
+            <dt>解決</dt><dd>温泉水ブロックの頂点位置を動かし、水量に応じて高さを変えるとともに、上面を流れる方向へ傾けた。さらにUVスクロールでテクスチャが流れて見えるようにした</dd>
+            <dt>結果</dt><dd>温泉水ブロックの見た目がより自然になり、詳細画面を開かなくても流れの方向がひと目でわかるようになった</dd>
+          </dl>
+          <p class="links point-links"><a class="btn ghost" href="https://x.com/H6am9u/status/2066382029940527198" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>開発過程デモ<span class="plat">| X</span></a></p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 作品3：火の魔術師 -->
+    <article class="work slide" id="work-arcana" data-tone="light">
+      <div class="slide-bg" style="background-image: url('assets/images/arcana.jpg')">
+        <video class="bg-video" src="assets/videos/Arcana_GamePlay.mp4" poster="assets/videos/Arcana_GamePlay.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+      </div>
+      <div class="work-media">
+        <img class="shot" src="assets/images/arcana.jpg" alt="火の魔術師：アルカナ ゲーム画面">
+        <p class="links">
+          <a class="btn ghost" href="https://www.youtube.com/watch?v=M5rxvs-InvQ" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>プレイ動画<span class="plat">| YouTube</span></a>
+          <a class="btn ghost" href="https://store.steampowered.com/app/2941150/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10a5 5 0 0 1 0 10c-1.6 0-2.4-1-3-2h-4c-.6 1-1.4 2-3 2A5 5 0 0 1 7 7zm0 3v1.5H5.5v1H7V14h1v-1.5h1.5v-1H8V10zm8.5 1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm2-1.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>ゲームページ<span class="plat">| Steam</span></a>
+        </p>
+      </div>
+      <div class="work-body">
+        <ul class="tags"><li class="tag team">チーム制作</li><li class="tag">Steam配信</li><li class="tag">台湾 放視大賞 入選</li></ul>
+        <h3>火の魔術師：アルカナ</h3>
+        <ul class="meta">
+          <li><b>ジャンル</b><span>3Dアクション・シューティング</span></li>
+          <li><b>制作時期</b><span>台湾の大学 4年次</span></li>
+          <li><b>制作人数</b><span>5人</span></li>
+          <li><b>担当</b><span>敵キャラクター・ボスの行動AIの設計と実装<br>一部の敵・ステージのモデリング<br>一部の攻撃エフェクト</span></li>
+          <li><b>開発環境</b><span>Unity C#</span></li>
+        </ul>
+        <p class="summary">
+          未来から来た機械トランプに侵略された、タロットたちの故郷<span class="term">運命の輪</span>が舞台。
+          プレイヤーは帰還した魔術師<span class="term">アルカナ</span>となり、生き残りの<span class="term">愚者</span>の助けを借りて力を取り戻し、
+          機械の大魔王<span class="term">ショーハンド</span>から故郷を奪還する三人称アクションシューティングゲームです。
+        </p>
+
+        <h4>技術的な工夫</h4>
+        <div class="point">
+          <img class="point-img" src="assets/images/arcana_point1.jpg" alt="NavMeshによる経路探索の画面">
+          <p class="point-title">敵の経路探索</p>
+          <dl>
+            <dt>課題</dt><dd>さまざまな地形のステージ上で、敵を自由に移動させたい</dd>
+            <dt>解決</dt><dd>UnityのNavMesh機能を導入し、ステージに合わせて設定を調整した</dd>
+            <dt>結果</dt><dd>敵のプロトタイプが、設定した地形の上を移動できるようになった。既存の仕組みを自分のゲームに組み込んで調整する、初めての経験となった</dd>
+          </dl>
+        </div>
+        <div class="point">
+          <img class="point-img" src="assets/images/arcana_point2.jpg" alt="敵の攻撃範囲の確認画面">
+          <p class="point-title">敵の戦闘行動</p>
+          <dl>
+            <dt>課題</dt><dd>チームで設計した敵の行動は、敵とプレイヤーの位置関係や連続攻撃の順番など、考慮すべき条件がどんどん増え、一般的なステートマシンでは管理が難しくなった</dd>
+            <dt>解決</dt><dd>ビヘイビアツリー（Behavior Tree）を導入し、条件と行動をツリー構造で整理した</dd>
+            <dt>結果</dt><dd>条件が増えても行動を整理して管理しやすくなり、複雑な行動パターンも無理なく実装できるようになった</dd>
+          </dl>
+        </div>
+      </div>
+    </article>
+
+    <!-- 作品4：トントンカンカン -->
+    <article class="work slide" id="work-dungeon">
+      <div class="slide-bg" style="background-image: url('assets/images/tontonkankan.jpg')">
+        <video class="bg-video" src="assets/videos/TonTonKanKan_GamePlay.mp4" poster="assets/videos/TonTonKanKan_GamePlay.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+      </div>
+      <div class="work-media">
+        <img class="shot" src="assets/images/tontonkankan.jpg" alt="tontonkankan ゲーム画面" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'media-placeholder',textContent:'assets/images/tontonkankan.jpg を置くと表示されます'}))">
+        <p class="links">
+          <a class="btn ghost" href="https://www.youtube.com/watch?v=wp-FWesp7Ds" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>プレイ動画<span class="plat">| YouTube</span></a>
+          <a class="btn ghost" href="https://yasuhira1769.itch.io/tontonkankan" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10a5 5 0 0 1 0 10c-1.6 0-2.4-1-3-2h-4c-.6 1-1.4 2-3 2A5 5 0 0 1 7 7zm0 3v1.5H5.5v1H7V14h1v-1.5h1.5v-1H8V10zm8.5 1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm2-1.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>ゲームページ<span class="plat">| itch.io</span></a>
+          <a class="btn ghost" href="https://x.com/H6am9u/status/2028885285338267668" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg>公開ポスト<span class="plat">| X</span></a>
+        </p>
+      </div>
+      <div class="work-body">
+        <ul class="tags"><li class="tag team">チーム制作</li></ul>
+        <h3>トントンカンカン</h3>
+        <ul class="meta">
+          <li><b>ジャンル</b><span>2Dアクション・カスタマイズ</span></li>
+          <li><b>制作時期</b><span>2025年10月〜2026年2月（約4か月半）</span></li>
+          <li><b>制作人数</b><span>4人</span></li>
+          <li><b>担当</b><span>全体のフレームワーク設計／ランダムダンジョンのマップ生成アルゴリズム</span></li>
+          <li><b>開発環境</b><span>C++20／DirectX 11／KdFramework</span></li>
+        </ul>
+        <p class="summary">
+          パーツを組み合わせて作り上げた自機<span class="term">BATTLE UNIT</span>で敵と戦い、
+          撃破して手に入れたパーツで自機をさらに強化・改造していく2Dアクションカスタマイズゲームです。
+        </p>
+
+        <h4>技術的な工夫</h4>
+        <div class="point">
+          <img class="point-img" src="assets/images/tonkan_point1.jpg" alt="チームで共有したクラス図" style="object-fit: contain; background: #fff;">
+          <p class="point-title">チーム開発のクラス設計</p>
+          <dl>
+            <dt>課題</dt><dd>4人で同時に開発すると、設計がバラバラになり、分担が曖昧なまま実装がぶつかってしまう</dd>
+            <dt>解決</dt><dd>適切なフレームワークとクラス設計を作成し、draw.ioのUMLクラス図で設計を統一するとともに、担当を色分けして分担した</dd>
+            <dt>結果</dt><dd>図を見るだけで互いのAPIや担当をすぐに把握でき、ゲームを無事に完成させることができた</dd>
+          </dl>
+        </div>
+        <div class="point">
+          <img class="point-img" src="assets/images/tonkan_point2.jpg" alt="マップ生成の途中経過">
+          <p class="point-title">ランダムダンジョン生成</p>
+          <dl>
+            <dt>課題</dt><dd>スタートからゴールにたどり着けなかったり、道中で十分な数のバトル・補給部屋を通らなかったりと、理想的でないマップが生成されてしまう</dd>
+            <dt>解決</dt><dd>YouTubeで公開されている先人たちの解説を参考に、複数のアルゴリズムを試した。最終的に、部屋同士を押し出して分離してから通路でつなぐ方式に落ち着いた</dd>
+            <dt>結果</dt><dd>スタートからゴールに必ず到達できるうえ、部屋の種類ごとにサイズを調整でき、道中で通るバトル・補給部屋の数も自由に設定できるようになった</dd>
+          </dl>
+          <p class="links point-links"><a class="btn ghost" href="https://x.com/H6am9u/status/1994957643811840152" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>開発過程デモ<span class="plat">| X</span></a></p>
+        </div>
+      </div>
+    </article>
+
+    <!-- 作品5：CROSS -->
+    <article class="work slide" id="work-cross">
+      <div class="slide-bg" style="background-image: url('assets/images/cross.jpg')">
+        <video class="bg-video" src="assets/videos/CROSS_GamePlay.mp4" poster="assets/videos/CROSS_GamePlay.jpg" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+      </div>
+      <div class="work-media">
+        <img class="shot" src="assets/images/cross.jpg" alt="cross ゲーム画面" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'media-placeholder',textContent:'assets/images/cross.jpg を置くと表示されます'}))">
+        <p class="links">
+          <a class="btn ghost" href="https://www.youtube.com/watch?v=6CC6l14yl4A" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>プレイ動画<span class="plat">| YouTube</span></a>
+          <a class="btn ghost" href="https://yasuhira1769.itch.io/cross" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10a5 5 0 0 1 0 10c-1.6 0-2.4-1-3-2h-4c-.6 1-1.4 2-3 2A5 5 0 0 1 7 7zm0 3v1.5H5.5v1H7V14h1v-1.5h1.5v-1H8V10zm8.5 1a1 1 0 1 0 0 2 1 1 0 0 0 0-2zm2-1.5a1 1 0 1 0 0 2 1 1 0 0 0 0-2z"/></svg>ゲームページ<span class="plat">| itch.io</span></a>
+          <a class="btn ghost" href="https://x.com/H6am9u/status/1975599459435487674" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z"/></svg>公開ポスト<span class="plat">| X</span></a>
+        </p>
+      </div>
+      <div class="work-body">
+        <ul class="tags"><li class="tag">個人制作</li></ul>
+        <h3>CROSS</h3>
+        <ul class="meta">
+          <li><b>ジャンル</b><span>2Dパズル</span></li>
+          <li><b>制作時期</b><span>2025年8月〜10月（約2か月）</span></li>
+          <li><b>制作人数</b><span>1人</span></li>
+          <li><b>開発環境</b><span>C++20／DirectX 11／KdFramework</span></li>
+        </ul>
+        <p class="summary">
+          <span class="term">光の点</span>をドラッグして線でつなぎ、線を<ruby class="ruby-en">交わ<rt>CROSS</rt></ruby>らせて星を生み出す。
+          その星を正しい位置へ導く2Dパズルゲームです。
+        </p>
+
+        <h4>技術的な工夫</h4>
+        <div class="point">
+          <img class="point-img" src="assets/images/cross_point1.jpg" alt="図形とローマ数字で描いたステージ画面">
+          <p class="point-title">図形描画</p>
+          <dl>
+            <dt>課題</dt><dd>課題の制約により、画像素材を直接使うことができない</dd>
+            <dt>解決</dt><dd>円弧・三角形・星形・破線などを描く関数や、独自デザインのローマ数字（Ⅰ・Ⅱ・Ⅲなど）を自作し、図形だけで成り立つデザインを採用した</dd>
+            <dt>結果</dt><dd>プレイヤーから「高級家具のような雰囲気」という評価をいただいた</dd>
+          </dl>
+          <p class="links point-links"><a class="btn ghost" href="https://x.com/H6am9u/status/1962759382586081447" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>開発過程デモ<span class="plat">| X</span></a></p>
+        </div>
+      </div>
+    </article>
+      </div>
+      <button class="arrow next" type="button" aria-label="次の作品">&#10095;</button>
+      <div class="dots"></div>
+    </div>
+
+  </section>
+
+</main>
+
+
+<script>
+// タブ切り替え
+(function () {
+  const panels = document.querySelectorAll('.tab-panel');
+  const tabs = document.querySelectorAll('[data-tab]');
+  document.body.classList.add('js-tabs');
+
+  // 指定したタブを表示
+  function show(id) {
+    panels.forEach(p => p.classList.toggle('active', p.id === id));
+    tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === id));
+  }
+
+  // URLの#からタブを決める
+  function fromHash() {
+    const el = document.getElementById(location.hash.slice(1));
+    const panel = el && el.closest('.tab-panel');
+    if (panel) {
+      show(panel.id);
+      el.scrollIntoView();
+    }
+  }
+
+  tabs.forEach(t => t.addEventListener('click', e => {
+    e.preventDefault();
+    show(t.dataset.tab);
+    history.replaceState(null, '', '#' + t.dataset.tab);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }));
+  window.addEventListener('hashchange', fromHash);
+
+  show('works');
+  fromHash();
+})();
+</script>
+
+<script>
+// 作品スライドの切り替え
+(function () {
+  const root = document.getElementById('carousel');
+  const slides = [...root.querySelectorAll('.slide')];
+  let cur = 0;
+  let collapsed = false;
+  document.body.classList.add('js-carousel');
+
+  // カルーセルの下に詳細エリアを作る
+  const detail = document.createElement('div');
+  detail.className = 'detail-area';
+  detail.id = 'work-detail';
+  detail.innerHTML = '<div class="detail-left"><p class="side-label">作品一覧</p><nav class="detail-side" aria-label="作品一覧"></nav>'
+    + '<button type="button" class="back-btn">&#9650; 動画に戻る</button></div><div class="detail-main"></div>';
+  root.after(detail);
+  const side = detail.querySelector('.detail-side');
+  // 作品一覧の下の「動画に戻る」
+  detail.querySelector('.back-btn').addEventListener('click', () => moveTo(root));
+  const main = detail.querySelector('.detail-main');
+  const dots = root.querySelector('.dots');
+
+  // たたんだ時に残るタブ
+  const tab = document.createElement('button');
+  tab.type = 'button';
+  tab.className = 'card-tab';
+  tab.addEventListener('click', () => setCollapsed(false));
+  root.appendChild(tab);
+
+  // 情報カードのたたむ／戻す
+  function setCollapsed(v) {
+    collapsed = v;
+    root.classList.toggle('collapsed', v);
+    tab.innerHTML = '&#9650; 作品情報｜' + slides[cur].dataset.title;
+  }
+
+  // スクロールバーを除いた画面幅を使う
+  function fitWidth() {
+    document.documentElement.style.setProperty('--vw', document.documentElement.clientWidth + 'px');
+  }
+  fitWidth();
+  window.addEventListener('resize', fitWidth);
+
+  // 表示用の改行：タイトルは「♡」の後
+  slides.forEach(sl => {
+    const h = sl.querySelector('.work-body h3');
+    h.innerHTML = h.innerHTML.replace('♡', '♡<br>');
+  });
+
+  // 各作品に小さい情報カードと詳細ボタンを作る
+  slides.forEach((sl, i) => {
+    const body = sl.querySelector('.work-body');
+    sl.dataset.title = body.querySelector('h3').textContent;
+    const card = document.createElement('div');
+    card.className = 'float-card';
+    const fold = document.createElement('button');
+    fold.type = 'button';
+    fold.className = 'fold-btn';
+    fold.setAttribute('aria-label', '情報をたたむ');
+    fold.innerHTML = '&#8722;';
+    fold.addEventListener('click', () => setCollapsed(true));
+    card.appendChild(fold);
+    const shot = sl.querySelector('.work-media img');
+    if (shot) {
+      const t = document.createElement('img');
+      t.className = 'card-thumb';
+      t.src = shot.getAttribute('src');
+      t.alt = '';
+      card.appendChild(t);
+    }
+    card.appendChild(body.querySelector('.tags').cloneNode(true));
+    card.appendChild(body.querySelector('h3').cloneNode(true));
+    const mini = document.createElement('ul');
+    mini.className = 'meta mini';
+    [...body.querySelectorAll('.meta li')].slice(0, 3).forEach(li => mini.appendChild(li.cloneNode(true)));
+    card.appendChild(mini);
+    const links = sl.querySelector('.work-media .links');
+    if (links) card.appendChild(links.cloneNode(true));
+    const open = document.createElement('button');
+    open.type = 'button';
+    open.className = 'detail-btn';
+    open.innerHTML = '&#9776; 詳細を見る';
+    open.addEventListener('click', () => moveTo(detail));
+    card.appendChild(open);
+    sl.appendChild(card);
+
+    // 詳細は下のエリアへ移す（縮図つきヘッダーと工夫の小カード）
+    const item = document.createElement('div');
+    item.className = 'detail-item';
+    item.dataset.for = sl.id;
+    const head = document.createElement('div');
+    head.className = 'detail-head';
+    // 左：縮図とリンク、右：基本情報
+    const media = document.createElement('div');
+    media.className = 'detail-media';
+    if (shot) {
+      const t = document.createElement('img');
+      t.className = 'detail-thumb';
+      t.src = shot.getAttribute('src');
+      t.alt = '';
+      media.appendChild(t);
+    }
+    if (links) media.appendChild(links.cloneNode(true));
+    head.appendChild(media);
+    const info = document.createElement('div');
+    info.className = 'detail-info';
+    ['.tags', 'h3', '.meta'].forEach(q => { const el = body.querySelector(q); if (el) info.appendChild(el); });
+    // 詳細ではジャンルと開発環境を区切り記号なしで改行
+    info.querySelectorAll('.meta li').forEach(li => {
+      const key = li.querySelector('b').textContent;
+      const sep = key === 'ジャンル' ? '・' : key === '開発環境' ? '／' : null;
+      if (sep) {
+        const sp = li.querySelector('span');
+        sp.innerHTML = sp.innerHTML.split(sep).join('<br>');
+      }
+    });
+    head.appendChild(info);
+    body.prepend(head);
+    const pts = [...body.querySelectorAll('.point')];
+    if (pts.length) {
+      const grid = document.createElement('div');
+      grid.className = 'point-grid';
+      pts[0].before(grid);
+      pts.forEach(pt => grid.appendChild(pt));
+    }
+    item.appendChild(body);
+    main.appendChild(item);
+
+    // 左の作品一覧
+    const si = document.createElement('button');
+    si.type = 'button';
+    si.className = 'side-item';
+    si.innerHTML = (shot ? '<img src="' + shot.getAttribute('src') + '" alt="">' : '') + '<span></span>';
+    // 「：」の後で改行
+    si.querySelector('span').innerHTML = sl.dataset.title.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace('：', '：<br>').replace('♡', '♡<br>');
+    si.addEventListener('click', () => go(i, Math.sign(i - cur)));
+    side.appendChild(si);
+
+    // ドット
+    const d = document.createElement('button');
+    d.type = 'button';
+    d.setAttribute('aria-label', sl.dataset.title);
+    d.addEventListener('click', () => go(i, Math.sign(i - cur)));
+    dots.appendChild(d);
+  });
+
+  // 指定した番号の作品を表示
+  function go(i, dir = 0) {
+    const prev = slides[cur];
+    prev.classList.remove('open');
+    cur = (i + slides.length) % slides.length;
+    const next = slides[cur];
+    slides.forEach(sl => sl.classList.remove('active', 'leaving', 'from-right', 'from-left'));
+    next.classList.add('active');
+    // 背景は押した方向から入る
+    if (dir !== 0 && prev !== next) {
+      const cls = dir > 0 ? 'from-right' : 'from-left';
+      prev.classList.add('leaving', cls);
+      next.classList.add(cls);
+      clearTimeout(go.t);
+      // 終わったらクラスを外す（タブ切替で再生されないように）
+      go.t = setTimeout(() => { prev.classList.remove('leaving', cls); next.classList.remove(cls); }, 600);
+    }
+    setCollapsed(collapsed);
+    // 下の詳細も切り替える
+    main.querySelectorAll('.detail-item').forEach(d => d.classList.toggle('active', d.dataset.for === next.id));
+    main.scrollTop = 0;
+    [...side.children].forEach((b, k) => b.classList.toggle('active', k === cur));
+    [...dots.children].forEach((b, k) => b.classList.toggle('active', k === cur));
+    root.dataset.tone = slides[cur].dataset.tone || 'dark';
+    // 表示中の作品の動画だけ再生
+    slides.forEach((sl, k) => sl.querySelectorAll('.bg-video').forEach(v => {
+      v.muted = true;
+      v.loop = true;
+      if (k === cur) v.play().catch(() => {});
+      else v.pause();
+    }));
+    document.querySelectorAll('.work-index .chip').forEach(c =>
+      c.classList.toggle('active', c.getAttribute('href') === '#' + slides[cur].id));
+  }
+
+  root.querySelector('.prev').addEventListener('click', () => go(cur - 1, -1));
+  root.querySelector('.next').addEventListener('click', () => go(cur + 1, 1));
+
+  // キーボード操作
+  document.addEventListener('keydown', e => {
+    if (!document.getElementById('works').classList.contains('active')) return;
+    if (e.key === 'ArrowLeft') go(cur - 1, -1);
+    if (e.key === 'ArrowRight') go(cur + 1, 1);
+  });
+
+  // スマホのスワイプ
+  let sx = null;
+  root.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
+  root.addEventListener('touchend', e => {
+    if (sx === null) return;
+    const dx = e.changedTouches[0].clientX - sx;
+    if (Math.abs(dx) > 50) go(cur + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+    sx = null;
+  });
+
+  // 作品名タグや#リンクから該当作品へ
+  function fromHash() {
+    const i = slides.findIndex(sl => '#' + sl.id === location.hash);
+    if (i >= 0) { go(i, Math.sign(i - cur)); root.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', fromHash);
+
+  // 作品タブの時はフッターを隠す
+  const works = document.getElementById('works');
+  const syncSnap = () => document.documentElement.classList.toggle('snap', works.classList.contains('active'));
+  new MutationObserver(syncSnap).observe(works, { attributes: true, attributeFilter: ['class'] });
+  syncSnap();
+
+  // ホイール一回で動画と詳細を切り替える
+  let lock = false;
+  function moveTo(el) {
+    lock = true;
+    window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 60, behavior: 'smooth' });
+    setTimeout(() => { lock = false; }, 800);
+  }
+  window.addEventListener('wheel', e => {
+    if (!works.classList.contains('active') || matchMedia('(max-width: 760px)').matches) return;
+    if (lock) { e.preventDefault(); return; }
+    const inDetail = detail.getBoundingClientRect().top < window.innerHeight / 2;
+    if (!inDetail) {
+      if (e.deltaY > 0) { e.preventDefault(); moveTo(detail); }
+      return;
+    }
+    // 詳細の中は普通にスクロールし、一番上でさらに上なら動画へ
+    const inMain = main.contains(e.target);
+    if (e.deltaY < 0 && (!inMain || main.scrollTop <= 0)) { e.preventDefault(); moveTo(root); }
+    else if (!inMain) e.preventDefault();
+  }, { passive: false });
+
+  go(0);
+  fromHash();
+})();
+</script>
+</body>
+</html>
